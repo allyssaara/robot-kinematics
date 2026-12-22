@@ -4,8 +4,8 @@ import pytest
 
 from diffdrive.kinematics import forward, integrate_pose, inverse
 
-
 L = 0.30  # jarak antar-roda (m)
+
 
 def test_maju_lurus():
     v, w = forward(0.5, 0.5, L)
